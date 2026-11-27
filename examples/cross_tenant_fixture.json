@@ -1,0 +1,13 @@
+{
+  "purpose": "Synthetic fixture for tenant-boundary retrieval tests; not real user data.",
+  "principals": [
+    {"subject_id": "user-acme-eng", "tenant_id": "acme", "roles": ["engineer"]},
+    {"subject_id": "user-acme-finance", "tenant_id": "acme", "roles": ["finance"]}
+  ],
+  "documents": [
+    {"doc_id": "acme-runbook", "tenant_id": "acme", "allowed_roles": null},
+    {"doc_id": "acme-invoice-guide", "tenant_id": "acme", "allowed_roles": ["finance"]},
+    {"doc_id": "globex-runbook", "tenant_id": "globex", "allowed_roles": null},
+    {"doc_id": "globex-launch-plan", "tenant_id": "globex", "allowed_roles": ["leadership"]}
+  ]
+}
